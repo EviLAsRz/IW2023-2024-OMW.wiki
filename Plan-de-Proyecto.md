@@ -6,7 +6,7 @@
 5. Diseño de Interfaz de Usuario --> Álvaro Santos Romero, Antonio Roldán Andrade, Alejandro Guerrero Medina.
 6. Programador --> Álvaro Santos Romero, Antonio Roldán Andrade, Alejandro Guerrero Medina.
 7. Tester --> Álvaro Santos Romero, Antonio Roldán Andrade, Alejandro Guerrero Medina.
-8. Administrador de Sistemas --> Álvaro Santos Romero y Antonio Roldán Andrade.
+8. Administrador de Sistemas --> Álvaro Santos Romero, Antonio Roldán Andrade, Alejandro Guerrero Medina.
 
 ***
 
