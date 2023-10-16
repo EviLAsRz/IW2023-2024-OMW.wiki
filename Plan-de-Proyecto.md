@@ -12,6 +12,9 @@
 
 ### Roadmap del proyecto
 
+* Hito 0: Creación de las bases de la wiki, así como asentar las bases mínimas para la documentación del proyecto, así como las herramientas necesarias para el correcto desarrollo del trabajo.
+
+
 ***
 
 ### Periodicidad y ubicación de reuniones
