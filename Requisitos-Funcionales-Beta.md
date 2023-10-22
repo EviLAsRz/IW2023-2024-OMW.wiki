@@ -1,3 +1,4 @@
+```plantuml
 @startuml
 !define UserSystem <<User, Orchid>> 
 !define SystemEntity <<System, SkyBlue>> 
@@ -17,5 +18,5 @@ User --> ConsultarVolumen : Consultar Volumen Mensual y Desglose
 User --> DescargarFacturas : Descargar Facturas en PDF
 User --> ActivarOpciones : Activar Opciones
 User --> CanalizarConsultas : Canalizar Consultas/Reclamaciones
-
 @enduml
+```
