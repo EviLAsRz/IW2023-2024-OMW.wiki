@@ -1,23 +1,21 @@
 ```mermaid
-graph TD
 
-subgraph Usuarios
-    UC1(Consultar / Cambiar Servicios)
-    UC2(Consultar Uso)
-    UC3(Descargar Facturas)
-    UC4(Administrar Opciones)
-    UC5(Realizar Consultas/Reclamaciones)
-end
+graph LR
+    A[Usuarios] -- "Gestión de Servicios" --> B[Sistema]
+    A -- "Mostrar volumen mensual" --> B
+    A -- "Mostrar desglose de llamadas" --> B
+    A -- "Mostrar sms" --> B
+    A -- "Mostrar consumo de datos" --> B
+    A -- "Imprimir facturas" --> B
+    A -- "Gestión de Opciones" --> B
+    B -- "Gestión consultas" --> C[Empleados]
+    B -- "Gestión reclamaciones" --> C[Empleados]
+```
 
-subgraph Sistema
-    UC6(Atender Consultas/Reclamaciones)
-end
+```mermaid
 
-UC1 --> Sistema
-UC2 --> Sistema
-UC3 --> Sistema
-UC4 --> Sistema
-UC5 --> Sistema
-UC5 --> UC6
-
+graph LR
+    A[Departamento de Ventas y Marketing] -- "Gestionar características y tarifas de los servicios" --> B[Sistema]
+    C[Departamento de Atención al Cliente] -- "Gestionar contratos y atender consultas/reclamaciones" --> B
+    D[Departamento de Finanzas] -- "Generar y enviar facturas" --> B
 ```
