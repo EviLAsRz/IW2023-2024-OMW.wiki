@@ -1,7 +1,5 @@
-## Diagrama de casos de uso
-
-## Modelo de casos de uso
-![MC](https://github.com/EviLAsRz/IW2023-2024-OMW/blob/main/WikiImg/Modelo%20Conceptual.jpeg)
-
-## Modelo Conceptual
+## Diagrama de Casos de Uso
+![MC](https://github.com/EviLAsRz/IW2023-2024-OMW/blob/main/WikiImg/Diagrama%20de%20Casos%20de%20Uso.jpeg)
+## Modelo Conceptual de Datos
+![MC](https://github.com/EviLAsRz/IW2023-2024-OMW/blob/main/WikiImg/Modelo%20Conceptual%20de%20Datos.jpg)
 
