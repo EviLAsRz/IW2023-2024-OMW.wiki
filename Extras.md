@@ -1,5 +1,6 @@
-### Lanzamiento del servicio desde una instancia EC2 en AWS
+### Lanzamiento del servicio
 
+* EC2 AWS
 * Ubuntu Server 22.04
 * JDK 21
 * SGBD PostgreSQL (Necesario para el funcionamiento de las pruebas con Sonarqube)
