@@ -1,6 +1,6 @@
 ### Lanzamiento del servicio
 
-* EC2 AWS
+* EC2 AWS (instalación del servicio bare metal)
 * Ubuntu Server 22.04
 * JDK 21
 * SGBD PostgreSQL (Necesario para el funcionamiento de las pruebas con Sonarqube)
