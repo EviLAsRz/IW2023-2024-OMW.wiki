@@ -13,6 +13,7 @@
 * Envío de mails a los usuarios de la aplicación
 
 ### Sonarqube
-
+![SonarQube1](https://github.com/EviLAsRz/IW2023-2024-OMW/blob/main/WikiImg/sonar1.png)
+![SonarQube2](https://github.com/EviLAsRz/IW2023-2024-OMW/blob/main/WikiImg/sonar2.png)
 * Implementación de las pruebas de código fuente usando la herramienta Sonarqube
 * Se encuentra alojada en un servidor de pruebas
